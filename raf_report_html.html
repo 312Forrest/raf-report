@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAF Squadron Combat Report</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap');
+        
+        body {
+            background: linear-gradient(135deg, #f5e6d3 0%, #e8d4ba 100%);
+            font-family: 'Courier Prime', monospace;
+            padding: 20px;
+            color: #2c1810;
+        }
+        
+        .report {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #faf7f2;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            border: 3px solid #8b7355;
+            position: relative;
+        }
+        
+        .report::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 20px;
+            background: repeating-linear-gradient(
+                90deg,
+                #c41e3a 0px,
+                #c41e3a 10px,
+                #fff 10px,
+                #fff 20px,
+                #012169 20px,
+                #012169 30px
+            );
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px double #2c1810;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            margin-top: 20px;
+        }
+        
+        .roundel {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 15px;
+            position: relative;
+        }
+        
+        .roundel::before {
+            content: '🎯';
+            font-size: 80px;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        h1 {
+            font-family: 'Special Elite', cursive;
+            font-size: 28px;
+            margin: 10px 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        h2 {
+            font-family: 'Special Elite', cursive;
+            font-size: 18px;
+            margin: 5px 0;
+            color: #8b0000;
+        }
+        
+        .classification {
+            background: #c41e3a;
+            color: white;
+            padding: 8px 15px;
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+        
+        .summary {
+            background: #e8d4ba;
+            padding: 20px;
+            margin: 30px 0;
+            border-left: 5px solid #8b0000;
+            font-style: italic;
+        }
+        
+        .pilot-section {
+            margin: 30px 0;
+            padding: 20px;
+            background: white;
+            border: 2px solid #8b7355;
+            position: relative;
+        }
+        
+        .pilot-header {
+            font-family: 'Special Elite', cursive;
+            font-size: 20px;
+            margin-bottom: 5px;
+            color: #012169;
+        }
+        
+        .pilot-stats {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .pilot-icon {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 40px;
+        }
+        
+        .divider {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 24px;
+        }
+        
+        .recommendations {
+            background: #fff3cd;
+            padding: 25px;
+            margin: 30px 0;
+            border: 3px solid #8b7355;
+        }
+        
+        .recommendations h3 {
+            font-family: 'Special Elite', cursive;
+            color: #8b0000;
+            margin-top: 0;
+        }
+        
+        .recommendations ol {
+            line-height: 1.8;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 3px double #2c1810;
+        }
+        
+        .signature {
+            font-family: 'Special Elite', cursive;
+            font-size: 18px;
+            margin: 20px 0;
+        }
+        
+        .stamp {
+            display: inline-block;
+            border: 3px solid #8b0000;
+            color: #8b0000;
+            padding: 10px 20px;
+            transform: rotate(-5deg);
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .wing-decoration {
+            text-align: center;
+            font-size: 30px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="report">
+        <div class="header">
+            <div class="roundel"></div>
+            <h1>Královské Letectvo</h1>
+            <h2>Hlášení o bojových operacích perutě</h2>
+            <h2>Spojenecké operace</h2>
+            <div class="classification">DŮVĚRNÉ</div>
+        </div>
+        
+        <div class="summary">
+            <strong>SHRNUTÍ:</strong> Deset misí dokončeno s různými výsledky. Celkem potvrzených sestřelů: 59 nepřátelských letounů, 6 pozemních cílů zničeno. Peruť utrpěla značné ztráty - pět pilotů padlo v akci. Výkonnost se napříč letem značně liší, ale morálka zůstává vysoká.
+        </div>
+        
+        <div class="wing-decoration">✈ ━━━━━━━ ✈</div>
+        
+        <h2 style="text-align: center; font-size: 22px; margin: 30px 0;">HODNOCENÍ JEDNOTLIVÝCH PILOTŮ</h2>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🏆</div>
+            <div class="pilot-header">Rotný ADROD - Vyznamenáníhodná služba</div>
+            <div class="pilot-stats">Skóre: 730 bodů | 17,5 potvrzených sestřelů | 6 letů</div>
+            <p>Náš nejsmrtelnější pilot. Adrod létá s vypočítavou přesností veterána dvakrát staršího. Sedmnáct a půl potvrzených sestřelů za pouhých šest misí je mimořádný výkon. Ztratil dva stroje, ale pokaždé se dostal domů. Ten půlsestřel pochází ze sdíleného zásahu s Pomi nad kanálem La Manche. Chladnokrevný v boji, metodický v přístupu. Doporučuji k povýšení.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">⚔️</div>
+            <div class="pilot-header">Rotný SATAN - Vynikající služba</div>
+            <div class="pilot-stats">Skóre: 700 bodů | 9 potvrzených sestřelů | 6 letů</div>
+            <p>Satan své jméno vydobyl. Devět sestřelů, všechny mise splněny až na jednu, téměř vždy se vrátil s celým strojem. Je to pilot, kterého chcete mít na křídle, když jdete do pekla. Agresivní, ale ne bezohledný. Jednou přišel domů na prášcích, ale na druhý den už byl zpátky ve vzduchu. Ten druh pilota, co buduje morálku celé perutě.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">⭐</div>
+            <div class="pilot-header">Desátník MATĚJ - Velmi dobrá služba</div>
+            <div class="pilot-stats">Skóre: 520 bodů | 5 potvrzených sestřelů | 6 letů</div>
+            <p>Solidní, spolehlivý, profesionální. Matěj možná nemá nejvíce sestřelů, ale má něco vzácnějšího - konzistenci. Všechny mise splněny, pětkrát se vrátil bez škrábnutí, ani jednou nesestřelen. Plus jeden pozemní cíl. To je přesně ten typ pilota, který vyhrává války - ne snad tím nejblyštivějším způsobem, ale tím, že je tu den co den a dělá svou práci.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🛡️</div>
+            <div class="pilot-header">Svobodník MAVE - Dobrá služba</div>
+            <div class="pilot-stats">Skóre: 430 bodů | 3 sestřely + 1 pozemní cíl | 6 letů</div>
+            <p>Mave je opatrný pilot, a to není kritika. Pětkrát z šesti se vrátil s nepoškrabaným strojem. Tři vzdušné zásahy plus jeden pozemák nejsou nejimpozantnější čísla, ale chlap je naživu a létá. V této hře to není málo. Jednou dostal zásah, ale přivedl stroj domů. Dobrý týmový hráč, na kterého se dá spolehnout.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🔥</div>
+            <div class="pilot-header">Svobodník POMI - Dobrá služba s poznámkou</div>
+            <div class="pilot-stats">Skóre: 330 bodů | 8,5 sestřelů | 6 letů</div>
+            <p>Pomi je tiger v kokpitu - osm a půl sestřelů to dokazuje. Dvakrát dostal pořádný zásah, jednou musel přistát mimo základnu, jednou se vrátil raněný. Má talent, o tom není pochyb. Agresivní styl létání mu přináší výsledky. Sdílel jeden sestřel s Adrodem - dobrá koordinace v letu. S trochou více opatrnosti bude mezi nejlepšími.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">📈</div>
+            <div class="pilot-header">Svobodník FORREST - Uspokojivá služba</div>
+            <div class="pilot-stats">Skóre: 150 bodů | 4 sestřely | 6 letů</div>
+            <p>Forrest dělá pokroky. Čtyři potvrzené sestřely, pět misí splněno, třikrát se vrátil s čistým strojem. Dvakrát byl sestřelen, ale tady je - a to se počítá. Mladý, učí se, zlepšuje se. Je v něm potenciál. Potřebuje víc času ve vzduchu a získává potřebné zkušenosti. Vytrvá-li, bude z něj dobrý pilot.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🎯</div>
+            <div class="pilot-header">Poručík SIMEN - Specializovaná služba</div>
+            <div class="pilot-stats">Skóre: 20 bodů | 2 pozemní cíle | 3 lety</div>
+            <p>Simen začíná budovat svou kariéru. Tři lety, dvě mise splněny, zaměřil se na pozemní cíle - dva zničeny. Jednou raněn, jednou sestřelen, ale vrátil se dvakrát bez poškození, což ukazuje schopnost učit se z chyb. Možná najde své místo spíše v útočné roli než v psím souboji. Každý pilot má své silné stránky - pomůžeme mu najít ty jeho.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🐅</div>
+            <div class="pilot-header">Rotný TYGR - Agresivní styl</div>
+            <div class="pilot-stats">Skóre: -100 bodů | 9 sestřelů + 2 pozemní cíle | 4 lety</div>
+            <p>Tygr je útočný pilot par excellence. Devět sestřelů a dva pozemáky jsou čísla, která mluví sama za sebe. Třikrát sestřelen, ale třikrát se vrátil - to vypovídá o jeho odhodlání. Létá s odvahou, která mu přináší výsledky, i když za cenu osobního rizika. Jeho agresivita je cenná, teď jen najít způsob, jak ji zkombinovat s větší opatrností. Má potenciál stát se skutečným esem.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🌱</div>
+            <div class="pilot-header">Svobodník STEEV - Začínající pilot</div>
+            <div class="pilot-stats">Skóre: -180 bodů | 0 sestřelů | 4 lety</div>
+            <p>Steev má náročný start, ale neztrácí odhodlání. Čtyři lety v těžkých podmínkách, dvakrát sestřelen, jednou nouzové přistání mimo základnu. Zatím žádný sestřel, ale statečnost je mimo diskuzi. Každý pilot začínal - někteří potřebují jen více času najít své tempo. Doporučuji pokračovat ve výcviku a přidělit zkušenějšího vůdce letu jako mentora.</p>
+        </div>
+        
+        <div class="pilot-section">
+            <div class="pilot-icon">🎖️</div>
+            <div class="pilot-header">Poručík HERA - Odhodlaná služba</div>
+            <div class="pilot-stats">Skóre: -240 bodů | 3 sestřely | 5 letů</div>
+            <p>Hera prožívá náročnou kampaň. Třikrát padl, třikrát se vrátil - to samo o sobě vypovídá o jeho houževnatosti. Tři potvrzené sestřely ukazují, že má schopnosti, ale podmínky jsou proti němu tvrdé. Někdy štěstí chybí i těm nejlepším. Jedenkrát se vrátil bez poškození z pěti letů. Doporučuji přestávku na regeneraci a psychologické vyhodnocení, pak rozhodneme o dalším postupu. Jeho odvaha je nesporná.</p>
+        </div>
+        
+        <div class="divider">⚓ ━━━ ⚓</div>
+        
+        <div class="recommendations">
+            <h3>DOPORUČENÍ VELITELE PERUTĚ</h3>
+            <ol>
+                <li><strong>Okamžitá povýšení:</strong> Adrod, Satan doporučeni k Distinguished Flying Cross</li>
+                <li><strong>Zvláštní pozornost:</strong> Matěj kandidát na pozici velitele letu</li>
+                <li><strong>Další rozvoj:</strong> Tygr, Pomi - jejich agresivní styl přináší výsledky, podpora v taktickém rozvoji</li>
+                <li><strong>Mentoring:</strong> Hera a Steev - přidělit zkušené mentory, vyhodnotit pokrok po dalších misích</li>
+                <li><strong>Pozorování:</strong> Simen, Forrest - pokračovat v misích, sledovat vývoj</li>
+            </ol>
+            <p style="margin-top: 20px; font-style: italic;">Celkově je výkon perutě dobrý s výraznými úspěchy u nejlepších pilotů. Ztráty jsou součástí války, morálka zůstává vysoká. Každý pilot přispívá svým dílem k našemu společnému úsilí.</p>
+        </div>
+        
+        <div class="footer">
+            <div class="wing-decoration">✈ ━━━━━━━ ✈</div>
+            <div class="signature">Velitel perutě</div>
+            <div class="stamp">KONEC HLÁŠENÍ</div>
+        </div>
+    </div>
+</body>
+</html>
